@@ -16,6 +16,7 @@
 ![OAK-D](https://img.shields.io/badge/OAK--D%20Pro-Depth%20Camera-FF6B35?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
+
 <br/>
 
 > A **real-time computer vision system** that detects safe landing zones for **UAVs (drones) and ANAVs (Autonomous Nano Aerial Vehicles)** using the **OAK-D Pro stereo depth camera** with greyscale imaging, processed on **NVIDIA Jetson Orin Nano** edge hardware.
